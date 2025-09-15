@@ -1,0 +1,27 @@
+{
+  "os": "Windows-10-10.0.22631-SP0",
+  "python": "CPython 3.11.13",
+  "startedAt": "2025-09-15T23:19:49.995716Z",
+  "program": "c:\\Users\\rosal\\Documents\\mi-primera-rd\\mi-primera-red-densa-en-keras-3-mejoras\\las_tres_mejoras_en_mi_primera_red_densa.ipynb",
+  "codePath": "las_tres_mejoras_en_mi_primera_red_densa.ipynb",
+  "codePathLocal": "las_tres_mejoras_en_mi_primera_red_densa.ipynb",
+  "git": {
+    "commit": "1961888afac491efcc1cda863c90fb29fa4df65d"
+  },
+  "email": "rosalesaugustomp@gmail.com",
+  "root": "c:\\Users\\rosal\\Documents\\mi-primera-rd\\mi-primera-red-densa-en-keras-3-mejoras",
+  "host": "LAPTOP-QUMLO35Q",
+  "executable": "c:\\Users\\rosal\\anaconda3\\envs\\tensor_flow\\python.exe",
+  "cpu_count": 6,
+  "cpu_count_logical": 12,
+  "disk": {
+    "/": {
+      "total": "128849014784",
+      "used": "126982361088"
+    }
+  },
+  "memory": {
+    "total": "16505962496"
+  },
+  "writerId": "p1y71l73qpivc20kfeataqia3tgdrcbk"
+}
