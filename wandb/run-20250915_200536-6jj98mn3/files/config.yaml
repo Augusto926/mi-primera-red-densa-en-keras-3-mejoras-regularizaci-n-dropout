@@ -1,0 +1,63 @@
+_wandb:
+    value:
+        cli_version: 0.21.4
+        e:
+            txbfjejpiqyyrphdqlrm4lsjsiyc5c5o:
+                codePath: las_tres_mejoras_en_mi_primera_red_densa.ipynb
+                codePathLocal: las_tres_mejoras_en_mi_primera_red_densa.ipynb
+                cpu_count: 6
+                cpu_count_logical: 12
+                disk:
+                    /:
+                        total: "128849014784"
+                        used: "128281944064"
+                email: rosalesaugustomp@gmail.com
+                executable: c:\Users\rosal\anaconda3\envs\tensor_flow\python.exe
+                git:
+                    commit: 98002548a00879b1ed55e4e78c45928b4c23d26d
+                host: LAPTOP-QUMLO35Q
+                memory:
+                    total: "16505962496"
+                os: Windows-10-10.0.22631-SP0
+                program: c:\Users\rosal\Documents\mi-primera-rd\mi-primera-red-densa-en-keras-3-mejoras\las_tres_mejoras_en_mi_primera_red_densa.ipynb
+                python: CPython 3.11.13
+                root: c:\Users\rosal\Documents\mi-primera-rd\mi-primera-red-densa-en-keras-3-mejoras
+                startedAt: "2025-09-16T02:05:36.851096Z"
+                writerId: txbfjejpiqyyrphdqlrm4lsjsiyc5c5o
+        m: []
+        python_version: 3.11.13
+        t:
+            "1":
+                - 2
+                - 3
+                - 5
+                - 53
+            "2":
+                - 2
+                - 3
+                - 5
+                - 53
+            "3":
+                - 2
+                - 3
+                - 8
+                - 13
+                - 16
+                - 62
+            "4": 3.11.13
+            "5": 0.21.4
+            "8":
+                - 1
+                - 3
+            "10":
+                - 17
+            "12": 0.21.4
+            "13": windows-amd64
+batch_size:
+    value: 10
+epochs:
+    value: 400
+learning_rate:
+    value: 0.1
+optimizer:
+    value: SGD(momentum=0.9)
